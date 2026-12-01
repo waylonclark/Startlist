@@ -1,0 +1,396 @@
+Start List crawl — 2026-11-30 → 2028-05-30
+
+· runsignup
+  · series round seen: "SHOW ME MO GRAVEL SERIES" [gravel_grinder] 04/17/2027
+  · series round seen: "Dark Horse Trail Series (26.2 - 13.1 - 10k)" [gravel_grinder] 08/14/2027
+  · series round seen: "Shred the Pines MTB Series - 29 Pines" [mountain_bike_race] 12/06/2026
+  · series round seen: "Shred the Pines MTB Series - Lindsey Park" [mountain_bike_race] 12/20/2026
+  · series round seen: "Michigan Off Road Championship MTB Race Series" [mountain_bike_race] 03/01/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #1" [mountain_bike_race] 05/05/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #2" [mountain_bike_race] 05/12/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #3" [mountain_bike_race] 05/19/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #4" [mountain_bike_race] 05/26/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #5" [mountain_bike_race] 06/02/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #6" [mountain_bike_race] 06/09/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #7" [mountain_bike_race] 06/16/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #8" [mountain_bike_race] 06/23/2027
+  · series round seen: "Wednesday Night Mountain Bike Race Series #9" [mountain_bike_race] 06/30/2027
+  · series round seen: "XC Race Series presented by Stratton Bike Park ***POSTPONED****" [mountain_bike_race] 07/21/2027
+  · series round seen: "Zwift Winter Series Presented by MTCX" [bike_race] 01/05/2027
+  · series round seen: "Snow Crown Series" [bike_race] 01/09/2027
+  · series round seen: "Fifth Street RunSpringa Series" [bike_race] 03/25/2027
+  · series round seen: "Dark Horse Trail Series (26.2 - 13.1 - 10k)" [bike_race] 08/14/2027
+  · series round seen: "Texas Gravel Series 12 Month Season Pass" [bike_ride] 12/31/2027
+  345 candidate(s)
+
+· pages
+  ! https://epicrides.com/events/tour/tour-of-the-white-mountains-event-weekend-guide/: 403 https://epicrides.com/events/tour/tour-of-the-white-mountains-event-weekend-guide/
+  ~ Knobby Rock Gravel Grinder: 2026-09-05 outside window
+  0 candidate(s)
+
+· jsonld
+  0 candidate(s)
+
+· bikereg
+  bikereg adapter is a stub — no records returned
+  0 candidate(s)
+
+345 unique candidate(s) after de-dupe
+  · collapsed 9 rounds into "Wednesday Night Mountain Bike Race Series"
+  8 series round(s) folded
+
+GATE — kept 86, rejected 251
+    88 × no cycling signal in name
+    71 × name pattern
+    57 × under distance floor
+    18 × under non-race distance floor
+    10 × non-race, no distance
+     5 × multi-sport, no race signal
+     1 × club or social ride
+     1 × weak signal, no distance
+  kept breakdown: 56 race, 16 ride, 14 charity
+  ~ OCELOT GRAVEL RACE - LAGUNA ATASCOSA NWR: 0% detail
+  ~ SHOW ME MO GRAVEL SERIES: 0% detail
+  ~ Coal Miner's Gravel: 25% detail
+  ! Highlands Gravel Classic: deadline: 2026-12-30 predates the event year
+  ~ The Steel Dynamics Garbage Mountain Gravel Grinder: 0% detail
+  ~ KowTown Gravel: 25% detail
+  ~ Big Sky Gravel: 25% detail
+  ! Get Lost Gravel: deadline: 2026-12-31 predates the event year
+  ~ Fast Fitty Gravel Road Race: 25% detail
+  ! Garden City Gravel: deadline: 2026-12-31 predates the event year
+  ! Lyons-Heart Gravel Classic - Premier Gravel Bike Race in Mandan, North Dakota: deadline: 2026-12-31 predates the event year
+  ~ Rampart Rager Gravel: 38% detail
+  ! Mora Bike Tour and GraveLoppet Race: deadline: 2026-09-18 predates the event year
+  ~ The Dirty Mitten Gravel Bike Race: 0% detail
+  ~ Texas Canyon Mountain Bike Race: 13% detail
+  ~ Wednesday Night Mountain Bike Race Series: 38% detail
+  ~ 2027 Pierre's Hole 50/100 Mountain Bike Race: 0% detail
+  ! E-DIRTY CROSS - E-MTB RACE: dist: missing
+  ! Iola Snow Bully Fat Bike Race: dist: missing
+  ! Flat Bastard Gravel Grind: deadline: 2026-12-31 predates the event year
+  ! NWA Spring Classic Road Race: dist: missing
+  ! Montana Gravel Challenge: deadline: 2026-12-31 predates the event year
+  ~ Vino Fondo and Grindo Fondo Gran Fondos: 0% detail
+  ~ 2027 CKF UNBOUND Gravel: 25% detail
+  ~ CHAFE Gran Fondo: 25% detail
+  ~ KeyBank Gran Fondo: 0% detail
+  ~ Tour De Donut: 0% detail
+  ~ The Lone Wolf Gravel Race: 25% detail
+  ~ Pedal the Cause: 38% detail
+  ~ Solvang Century: 25% detail
+  ! Doc's Ride For Cody: dist: missing
+  ~ PEDAL AND PLAY IN PARADISE Sponsored by TEAM Punta Gorda: 25% detail
+  ~ Solvang Double Century: 25% detail
+  ! Ride 4A Reason 2027: deadline: 2026-12-02 predates the event year
+  ! Rise Up Racing's 5th Annual Happy Valley Preview Ride: deadline: 2026-05-23 predates the event year
+  ~ eC3 Tri-County Ice cream classic (Century, Century Metric, and 34.8 Miler Courses): 0% detail
+  ~ Scenic City Cyclo: 38% detail
+  ~ Cycle of Hope: 25% detail
+  ~ Burleson Honey Tour: 25% detail
+  ~ Brownsville Classic Loop Ride: 38% detail
+  ~ Bike-A-Thon: 38% detail
+  ~ C3 Tour De Francs: 0% detail
+  ! San Mar's The Great Bicycle Tour - TGBT XL: deadline: 2026-12-31 predates the event year
+  ~ Big Bull Falls Grand Fondo: 38% detail
+  ~ C3 Rolling Donuts ride: 0% detail
+  ! Covington Century Ride: deadline: 2026-12-24 predates the event year
+  ~ Fenner Ride 2026: 0% detail
+  ! Texas Gravel Series 12 Month Season Pass: dist: missing
+
+MATCHED TO EXISTING (2)
+  · 2027 CKF UNBOUND Gravel → unbound
+  · Bike the Coast Ventura → bike-the-coast-ca
+
+ADDED (28)
+  · OCELOT GRAVEL RACE - LAGUNA ATASCOSA NWR
+      new
+  · The Dirty South Roubaix
+      new
+  · South Jersey Gravel Grinder
+      new
+  · Waterloo G+G Gravel Race
+      new
+  · Grizzly Peak Century Ride
+      new
+  · San Juan Gravel Classic
+      new
+  · Big Sky Gravel
+      new
+  · The Dirty Mitten Gravel Bike Race
+      new
+  · The AlKEMist Gravel Fest
+      new
+  · Rode to Hell Gravel Bike Race
+      new
+  · Cliffrose High Desert Classic
+      new
+  · Cheaha Challenge Gran Fondo
+      new
+  · Vino Fondo and Grindo Fondo Gran Fondos
+      new
+  · OUTLAW GRAVEL
+      new
+  · Badlands Gravel Battle
+      new
+  · CHAFE Gran Fondo
+      new
+  · KeyBank Gran Fondo
+      new
+  · Tour De Donut
+      new
+  · The Lone Wolf Gravel Race
+      new
+  · Pedal the Cause
+      new
+  · PEDAL AND PLAY IN PARADISE Sponsored by TEAM Punta Gorda
+      new
+  · Blackwater Century
+      new
+  · Ride Around Kent County
+      new
+  · Cycle of Hope
+      new
+  · C3 Tour De Francs
+      new
+  · Ride Across Wisconsin
+      new
+  · Blazin' Saddle 75 Bicycle Rally
+      new
+  · IWP Ride Against Suicide 2027
+      new
+
+UPDATED (33)
+  · Randonneuring Gravel Rally of the Ozarks
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · SHOW ME MO GRAVEL SERIES
+      date: "2027-04-18" → "2027-04-17"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Coal Miner's Gravel
+      confidence: 0.68 → 0.69
+      deadline: — → "2027-04-13"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · The Steel Dynamics Garbage Mountain Gravel Grinder
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Guts Gravel Glory (GGG )
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Rampart Rager Gravel
+      confidence: 0.69 → 0.7
+      support: — → 3
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Texas Canyon Mountain Bike Race
+      confidence: 0.5 → 0.68
+      profile: — → "mountain"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Wednesday Night Mountain Bike Race Series
+      confidence: 0.53 → 0.55
+      support: — → 2
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · 2027 Pierre's Hole 50/100 Mountain Bike Race
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Peak2Peak Mountain Bike Classic
+      date: "2026-10-17" → "2027-10-16"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Ride Santa Barbara 100
+      date: "2026-10-17" → "2027-10-16"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Borrego Time Trial Classic
+      date: "2026-10-31" → "2027-10-30"
+      diff: 3 → 2
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Rez Gravel
+      lodging: — → "Sheraton Grand at Wild Horse Pass, Chandler AZ; Harrah's Ak-Chin Hotel, Maricopa AZ; camping available on-site for 2027"
+  · 7th Annual Jean Heuschen Memorial Gran Fondo presented by Naples Cyclery & Kelly Passidomo Kelly
+      dist: [100,100] → [30,100]
+      confidence: 0.73 → 0.74
+      deadline: — → "2027-02-14"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Solvang Century
+      cost: [155,165] → [144,165]
+      deadline: "2027-03-06" → "2027-02-20"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Solvang Double Century
+      deadline: "2027-04-03" → "2027-03-20"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Bedrock Valley Gravel Ride
+      lat: 33.7475203 → 33.7479929
+      lon: -116.9719684 → -116.9723886
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Pedal for Paratroopers
+      confidence: 0.55 → 0.56
+      profile: — → "rollers"
+      s: — → [100,0,0]
+      support: 3 → 2
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · 2027 Granfondo San Diego
+      profile: "rollers" → "lumpy"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Natchez Trace Century Ride
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · eC3 Tri-County Ice cream classic (Century, Century Metric, and 34.8 Miler Courses)
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Scenic City Cyclo
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Tour De South Jersey: Terra Nonno Ride
+      confidence: 0.71 → 0.73
+      s: — → [80,10,10]
+      deadline: — → "2027-05-22"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Burleson Honey Tour
+      cost: — → [45,45]
+      confidence: 0.51 → 0.53
+      tags: ["charity"] → ["ride"]
+      deadline: — → "2027-01-01"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Wheeling Heritage Trail Bicycle Tour
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Fort4Fitness Spring Cycle
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Brownsville Classic Loop Ride
+      cost: [60,60] → [65,65]
+      aid: 1 → 3
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Bike The Coast
+      confidence: 0.73 → 0.74
+      deadline: "2026-10-20" → "2027-02-08"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Pedal Across Lower Michigan (PALM)
+      city: "TBD" → "South Haven"
+      lat: 43.6211955 → 42.4030865
+      lon: -84.6824346 → -86.2736407
+      cost: — → [1,1]
+      confidence: 0.51 → 0.71
+      profile: — → "flat"
+      s: — → [100,0,0]
+      lastSeen: "2026-08-12" → "2026-11-30"
+  · Big Bull Falls Grand Fondo
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Fenner Ride 2026
+      date: "2026-10-24" → "2027-10-23"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Tour De South Jersey: Ride The Tide With Slack Tide Brewing
+      date: "2026-10-25" → "2027-10-24"
+      cost: [35,80] → [35,65]
+      s: [90,5,5] → [80,10,10]
+      deadline: "2026-10-25" → "2027-10-24"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Death Valley Century
+      date: "2026-11-14" → "2027-11-13"
+      cost: [181,181] → [187,187]
+      deadline: "2026-11-13" → "2027-11-11"
+      lastSeen: "2026-10-12" → "2026-11-30"
+
+NEEDS REVIEW (26)
+  · OCELOT GRAVEL RACE - LAGUNA ATASCOSA NWR
+      new
+  · SHOW ME MO GRAVEL SERIES
+      date: "2027-04-18" → "2027-04-17"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Coal Miner's Gravel
+      confidence: 0.68 → 0.69
+      deadline: — → "2027-04-13"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · The Steel Dynamics Garbage Mountain Gravel Grinder
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Big Sky Gravel
+      new
+  · The Dirty Mitten Gravel Bike Race
+      new
+  · Texas Canyon Mountain Bike Race
+      confidence: 0.5 → 0.68
+      profile: — → "mountain"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Wednesday Night Mountain Bike Race Series
+      confidence: 0.53 → 0.55
+      support: — → 2
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · 2027 Pierre's Hole 50/100 Mountain Bike Race
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Vino Fondo and Grindo Fondo Gran Fondos
+      new
+  · CHAFE Gran Fondo
+      new
+  · KeyBank Gran Fondo
+      new
+  · Tour De Donut
+      new
+  · The Lone Wolf Gravel Race
+      new
+  · Solvang Century
+      cost: [155,165] → [144,165]
+      deadline: "2027-03-06" → "2027-02-20"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · PEDAL AND PLAY IN PARADISE Sponsored by TEAM Punta Gorda
+      new
+  · Solvang Double Century
+      deadline: "2027-04-03" → "2027-03-20"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Pedal for Paratroopers
+      confidence: 0.55 → 0.56
+      profile: — → "rollers"
+      s: — → [100,0,0]
+      support: 3 → 2
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · eC3 Tri-County Ice cream classic (Century, Century Metric, and 34.8 Miler Courses)
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Ride Around Kent County
+      new
+  · Cycle of Hope
+      new
+  · Burleson Honey Tour
+      cost: — → [45,45]
+      confidence: 0.51 → 0.53
+      tags: ["charity"] → ["ride"]
+      deadline: — → "2027-01-01"
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Brownsville Classic Loop Ride
+      cost: [60,60] → [65,65]
+      aid: 1 → 3
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · C3 Tour De Francs
+      new
+  · Big Bull Falls Grand Fondo
+      lastSeen: "2026-10-12" → "2026-11-30"
+  · Fenner Ride 2026
+      date: "2026-10-24" → "2027-10-23"
+      lastSeen: "2026-10-12" → "2026-11-30"
+
+REJECTED (16)
+  · Highlands Gravel Classic
+      ! deadline: 2026-12-30 predates the event year
+  · Get Lost Gravel
+      ! deadline: 2026-12-31 predates the event year
+  · Garden City Gravel
+      ! deadline: 2026-12-31 predates the event year
+  · Lyons-Heart Gravel Classic - Premier Gravel Bike Race in Mandan, North Dakota
+      ! deadline: 2026-12-31 predates the event year
+  · Mora Bike Tour and GraveLoppet Race
+      ! deadline: 2026-09-18 predates the event year
+  · E-DIRTY CROSS - E-MTB RACE
+      ! dist: missing
+  · Iola Snow Bully Fat Bike Race
+      ! dist: missing
+  · Flat Bastard Gravel Grind
+      ! deadline: 2026-12-31 predates the event year
+  · NWA Spring Classic Road Race
+      ! dist: missing
+  · Montana Gravel Challenge
+      ! deadline: 2026-12-31 predates the event year
+  · Doc's Ride For Cody
+      ! dist: missing
+  · Ride 4A Reason 2027
+      ! deadline: 2026-12-02 predates the event year
+  · Rise Up Racing's 5th Annual Happy Valley Preview Ride
+      ! deadline: 2026-05-23 predates the event year
+  · San Mar's The Great Bicycle Tour - TGBT XL
+      ! deadline: 2026-12-31 predates the event year
+  · Covington Century Ride
+      ! deadline: 2026-12-24 predates the event year
+  · Texas Gravel Series 12 Month Season Pass
+      ! dist: missing
+
+SEEN, UNCHANGED (9)
+
+ARCHIVED (24)
+
+86 crawled — 28 added, 33 updated, 9 unchanged, 16 rejected
