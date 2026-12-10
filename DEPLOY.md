@@ -16,7 +16,7 @@ start-list/
 ├─ DEPLOY.md                     ← this file
 ├─ .github/
 │  └─ workflows/
-│     └─ discover.yml            ← the weekly crawl
+│     └─ discover.yml            ← the monthly crawl
 └─ pipeline/
    ├─ README.md
    ├─ run.js                     ← orchestrator (contains the UA contact string)
@@ -164,7 +164,7 @@ thin, score below the 0.7 confidence threshold, and land in the review queue
 instead of on the site. Nothing breaks — you just get less.
 
 Cost is small: enrichment is one call per *newly discovered or changed* event,
-not per event in the store. A typical weekly run is a handful of calls.
+not per event in the store. A typical monthly run is a handful of calls.
 
 ### 3.3 Allow Actions to open pull requests
 
@@ -243,7 +243,7 @@ tier, and elevation or surface numbers that appeared from nowhere.
 Merge the PR, then **Sync Changes** in VS Code to pull it into your local copy.
 Pages redeploys within a minute or two.
 
-After that the cron runs **Mondays, 11:00 UTC**. Change it in
+After that the cron runs **the 1st of every month, 11:00 UTC**. Change it in
 `.github/workflows/discover.yml`:
 
 ```yaml
@@ -314,7 +314,7 @@ stations, and cutoffs** — those live in prose, and the enricher is instructed 
 omit rather than guess, so you'll see gaps rather than fiction. That's
 deliberate: a blank field is recoverable, a confident wrong number isn't.
 
-Budget ten minutes a week on the PR. The realistic split is most of discovery
+Budget ten minutes a month on the PR. The realistic split is most of discovery
 automated, final course details confirmed by hand.
 
 ---

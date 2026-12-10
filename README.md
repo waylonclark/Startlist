@@ -47,7 +47,7 @@ start-list/
 ├─ image-slot.js                 image placeholder component
 ├─ package.json                  "type": "module" — required by the pipeline
 ├─ DEPLOY.md                     setup, hosting, and operations
-├─ .github/workflows/discover.yml   the weekly crawl
+├─ .github/workflows/discover.yml   the monthly crawl
 └─ pipeline/
    ├─ README.md                  pipeline internals
    ├─ run.js                     orchestrator
@@ -113,7 +113,7 @@ never reach the site. Records marked `verified: true` only accept updates to
 date, deadline, cost, and url.
 
 Realistic split: most of discovery automated, final course details confirmed by
-hand, about ten minutes a week reviewing the PR.
+hand, about ten minutes a month reviewing the PR.
 
 Crawling is throttled to one request every 1.5s with an identifying User-Agent
 and a contact address. Please keep it that way.

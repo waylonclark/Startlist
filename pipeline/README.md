@@ -27,7 +27,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 STARTLIST_CONTACT=you@yourdomain.com
 ```
 
-Scheduled runs live in `.github/workflows/discover.yml` (Mondays). They open a
+Scheduled runs live in `.github/workflows/discover.yml` (1st of each month). They open a
 PR rather than committing to main, so you approve changes before they publish.
 
 ## The store
