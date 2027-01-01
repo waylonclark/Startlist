@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-08T00:36:58.504Z",
+  "generated": "2027-01-01T19:23:00.012Z",
   "profiles": {
     "rollers": [
       0.2,
@@ -270,7 +270,36 @@
       ],
       "support": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
+      "needsReview": true,
+      "aid": 3
+    },
+    {
+      "name": "Club Spinistry Resolution Pop up Ride",
+      "date": "2027-01-02",
+      "city": "Gainesville",
+      "state": "TX",
+      "lat": 33.6248484,
+      "lon": -97.142753,
+      "url": "https://runsignup.com/Race/TX/Gainesville/ClubSpinistryResolutionPopUpRide",
+      "blurb": "Kick off your New Year’s resolutions the right way—with a solid dose of gravel! Staging from Thirty-Five Liberty in Gainesville, this pop-up ride is your chance to preride the planned Texas Chainring Massacre routes before race day. Route Options 75 miles 50 miles 35 miles Looking for more distance? Reach out to us if",
+      "dist": [
+        35,
+        50,
+        75
+      ],
+      "cost": [
+        25,
+        25
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.67,
+      "id": "club-spinistry-resolution-pop-up-ride-tx",
+      "deadline": "2027-01-02",
+      "support": 1,
+      "enriched": true,
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -284,7 +313,7 @@
       "blurb": "1Indigenous-led Adventure Rides Make Cycling Accessible on The Gila River Indian Community. The ride goes through portions of the Gila River Indian Community home of the Akimel O’otham (Pima) and Pee-Posh (Maricopa) tribes. This is a group adventure ride, not a race and we will average around 10 miles per hour so pack",
       "dist": [
         25,
-        60
+        85
       ],
       "cost": [
         1,
@@ -299,9 +328,42 @@
       "support": 3,
       "diff": 1,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "aid": 2,
       "lodging": "Free tent, vehicle, and small RV (dry) camping at Wellington Ranch, 930 Ironwood Rd, Sacaton, AZ 85147, available Jan 8, 11, 2027. Nearby hotels include Sheraton Grand at Wild Horse Pass, Wild Horse Pass Casino, and Harrah's Ak-Chin Hotel."
+    },
+    {
+      "name": "2027 Texas Chainring Massacre - Texas Gravel Series",
+      "date": "2027-01-23",
+      "city": "Gainesville",
+      "state": "TX",
+      "lat": 33.6248484,
+      "lon": -97.142753,
+      "url": "https://runsignup.com/Race/TX/Gainesville/TexasChainringMassacre2027",
+      "blurb": "Texas Chainring Massacre The Legend Continues. Kick off the Season Texas. Since 2010, the Texas Chainring Massacre has been the undisputed traditional kickoff to the gravel racing season. This isn't just a ride; it's a rite of passage. Over the years, the brutal beauty of this course has attracted the absolute",
+      "dist": [
+        35,
+        50,
+        75
+      ],
+      "cost": [
+        50,
+        75
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.8,
+      "id": "2027-texas-chainring-massacre-texas-gravel-tx",
+      "profile": "rollers",
+      "s": [
+        0,
+        100,
+        0
+      ],
+      "deadline": "2027-01-23",
+      "support": 1,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Texas Canyon Mountain Bike Race",
@@ -321,7 +383,7 @@
       "confidence": 0.5,
       "id": "texas-canyon-mountain-bike-race-az",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -342,7 +404,7 @@
       "confidence": 0.5,
       "id": "ocelot-gravel-race-laguna-atascosa-nwr-tx",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -393,16 +455,16 @@
       "url": "https://runsignup.com/Race/FL/Naples/JeanHeuschenCyclingSafetyAwarenessEvent",
       "blurb": "Welcome to the 7th Annual Jean Heuschen Memorial Gran Fondo presented by Naples Cyclery Kelly Passidomo Kelly Date: Sunday, February 14, 2027 Time: 7:00 AM Location: Naples Cyclery (Side Parking Lot) 813 Vanderbilt Beach Rd, Naples, FL 34108 Choose from 3 Rides: Piccolo Fondo 30 miles, Medio Fondo 62 miles, Gran Fondo",
       "dist": [
-        100,
+        30,
         100
       ],
       "cost": [
-        60,
-        60
+        80,
+        80
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.73,
+      "confidence": 0.74,
       "id": "7th-annual-jean-heuschen-memorial-gran-fond-fl",
       "tags": [
         "charity"
@@ -416,26 +478,69 @@
       "support": 3,
       "aid": 3,
       "enriched": true,
-      "lastSeen": "2026-10-12"
+      "lastSeen": "2027-01-01",
+      "deadline": "2027-02-14"
     },
     {
-      "name": "Randonneuring Gravel Rally of the Ozarks",
-      "date": "2027-03-06",
-      "city": "Mountain Home",
-      "state": "AR",
-      "lat": 36.3361391,
-      "lon": -92.3801187,
-      "url": "https://www.randonngravelrally.com",
-      "blurb": "We're postponing 2026 RGRO Randonneuring Gravel Rally of the Ozarks presented by Rapp's Barren Brewing Co. When Where ...sometime in 2027 in Mountain Home, AR Early Start...Late finish What Why? A unique gravel bike experience for you and your teammate! Completed in teams of two, the Randonneuring Gravel Rally",
+      "name": "Hill Country Hundy - Texas Gravel Series",
+      "date": "2027-02-20",
+      "city": "San Saba",
+      "state": "TX",
+      "lat": 31.122268,
+      "lon": -98.8397049,
+      "url": "https://runsignup.com/Race/TX/SanSaba/HillCountryHundy2027",
+      "blurb": "This route has it all...scenic views, historic locations and a truly challenging course. This gravel grinder delivers miles and miles of dirt, gravel and hardpack roads that are twisty, flowy, and relentlessly fun. Whether you are chasing series points on the long course or looking for a spirited day in the saddle, exp",
       "dist": [
-        61,
-        61
+        45,
+        70,
+        100
+      ],
+      "cost": [
+        50,
+        75
       ],
       "type": "gravel-race",
       "source": "runsignup",
-      "confidence": 0.85,
-      "id": "randonneuring-gravel-rally-of-the-ozarks-ar",
-      "lastSeen": "2026-12-08"
+      "confidence": 0.81,
+      "id": "hill-country-hundy-texas-gravel-series-tx",
+      "profile": "rollers",
+      "s": [
+        0,
+        90,
+        10
+      ],
+      "deadline": "2027-02-20",
+      "support": 2,
+      "diff": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Farmersville Filthy Fondo",
+      "date": "2027-02-27",
+      "city": "Farmersville",
+      "state": "TX",
+      "lat": 33.1632162,
+      "lon": -96.3603548,
+      "url": "https://runsignup.com/Race/TX/Farmersville/FarmersvilleFilthyFondo2027",
+      "blurb": "FREE for Club Spinistry members! Fee for non members covers a trial membership for the weekend that can be applied towards a full membership after the event. Route options of 40, 55 and 70 miles. Routes are a unique combination of back country road that included grave/dirt and rough pavement. Additionally the route uti",
+      "dist": [
+        40,
+        55,
+        70
+      ],
+      "cost": [
+        50,
+        50
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.64,
+      "id": "farmersville-filthy-fondo-tx",
+      "deadline": "2027-02-27",
+      "enriched": true,
+      "lastSeen": "2027-01-01",
+      "needsReview": true
     },
     {
       "name": "Solvang Century",
@@ -459,7 +564,7 @@
       "confidence": 0.53,
       "id": "solvang-century-ca",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true,
       "deadline": "2027-02-20",
       "cutoff": "5:00PM PST"
@@ -501,7 +606,49 @@
       "lodging": "Cabins and B&Bs in area wine trail; hotels in Carbondale, Anna, or Murphysboro nearby",
       "diff": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Seven Branches Gravel Ride",
+      "date": "2027-03-06",
+      "city": "Pine Mountain",
+      "state": "GA",
+      "lat": 32.8648522,
+      "lon": -84.8540982,
+      "url": "https://runsignup.com/Race/GA/PineMountain/SevenBranchesGravelRide",
+      "blurb": "The Seven Branches Gravel Bike Ride is a gravel ride, not a race, beginning and ending in Pine Mountain, GA. Your choice of two distances, a medium +-20 or a longer +-40 mile route. Both rides will take you through scenic Harris, Meriweather and Troup Counties. The proceeds of the event will go towards providin",
+      "dist": [
+        20,
+        40
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.54,
+      "id": "seven-branches-gravel-ride-ga",
+      "deadline": "2027-03-06",
+      "lodging": "FDR State Park camping and cabins, motels in Pine Mountain, Callaway Gardens cottages and lodge rooms",
+      "enriched": true,
+      "lastSeen": "2027-01-01",
+      "needsReview": true
+    },
+    {
+      "name": "Randonneuring Gravel Rally of the Ozarks",
+      "date": "2027-03-13",
+      "city": "Mountain Home",
+      "state": "AR",
+      "lat": 36.3361391,
+      "lon": -92.3801187,
+      "url": "https://www.randonngravelrally.com",
+      "blurb": "We're postponing 2026 RGRO Randonneuring Gravel Rally of the Ozarks presented by Rapp's Barren Brewing Co. When Where ...sometime in 2027 in Mountain Home, AR Early Start...Late finish What Why? A unique gravel bike experience for you and your teammate! Completed in teams of two, the Randonneuring Gravel Rally",
+      "dist": [
+        61,
+        61
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "randonneuring-gravel-rally-of-the-ozarks-ar",
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "mid-south",
@@ -540,6 +687,39 @@
       "source": "manual:seed",
       "lastSeen": "2026-08-01",
       "confidence": 0.6
+    },
+    {
+      "name": "Hillsboro Hustle - Texas Gravel Series",
+      "date": "2027-03-14",
+      "city": "Hillsboro",
+      "state": "TX",
+      "lat": 32.0108506,
+      "lon": -97.1303744,
+      "url": "https://runsignup.com/Race/TX/Hillsboro/HillsboroHustle2027",
+      "blurb": "Get ready for fast, rolling gravel. This gravel grinder delivers miles of predominantly unpaved, hardpack roads that are twisty, flowy, and relentlessly fun. Whether you are chasing series points on the long course or looking for a spirited day in the saddle, expect an honest test of fitness and self-sufficiency—no mas",
+      "dist": [
+        40,
+        57,
+        75
+      ],
+      "cost": [
+        50,
+        75
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.8,
+      "id": "hillsboro-hustle-texas-gravel-series-tx",
+      "profile": "rollers",
+      "s": [
+        10,
+        90,
+        0
+      ],
+      "deadline": "2027-03-14",
+      "support": 2,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "croatan-buck-fifty",
@@ -581,6 +761,31 @@
       "confidence": 0.6
     },
     {
+      "name": "Pedal With Purpose Parker County",
+      "date": "2027-03-20",
+      "city": "Willow Park",
+      "state": "TX",
+      "lat": 32.7626286,
+      "lon": -97.6505822,
+      "url": "http://unitedwayofparkercounty.org/pedalwithpurpose",
+      "blurb": "Experience the beauty of northeastern Parker County on a ride through scenic countryside, rolling hills, and quiet country roads. Pedal past open pastures, picturesque landscapes, and the charm of rural Texas. Whether you're joining us for 20 miles, 44 miles, or the full 100K, you'll find a ride worth rememberi",
+      "dist": [
+        20,
+        62
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.5,
+      "id": "pedal-with-purpose-parker-county-tx",
+      "tags": [
+        "ride"
+      ],
+      "profile": "rollers",
+      "enriched": true,
+      "lastSeen": "2027-01-01",
+      "needsReview": true
+    },
+    {
       "name": "PEDAL AND PLAY IN PARADISE Sponsored by TEAM Punta Gorda",
       "date": "2027-03-27",
       "city": "Punta Gorda",
@@ -599,8 +804,43 @@
       "id": "pedal-and-play-in-paradise-sponsored-by-tea-fl",
       "support": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
+    },
+    {
+      "name": "Death March Ride",
+      "date": "2027-03-27",
+      "city": "Norman",
+      "state": "IN",
+      "lat": 38.9525511,
+      "lon": -86.2749872,
+      "url": "https://www.dinoseries.com/death-march",
+      "blurb": "Riders compete in this unique self-supported bicycle race. The goal is to reach a select list of historical cemeteries in and around Hoosier National Forest. A “selfie” photo in front of each cemetery sign is proof of reaching the check-point. Terrain may include gravel forest roads, unmaintained county roads, mountain",
+      "dist": [
+        62,
+        62
+      ],
+      "cost": [
+        70,
+        125
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.76,
+      "id": "death-march-ride-in",
+      "profile": "lumpy",
+      "s": [
+        15,
+        60,
+        25
+      ],
+      "support": 3,
+      "aid": 2,
+      "cutoff": "6:00 p.m. — all teams must be returned to Start/Finish",
+      "lodging": "Friday night camping at Maumee Scout Reservation, $5 per person, no water or electric, restrooms available, tents/trailers/RVs welcome",
+      "diff": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Solvang Double Century",
@@ -627,9 +867,44 @@
         "charity"
       ],
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true,
       "deadline": "2027-03-20"
+    },
+    {
+      "name": "Gravel Sweetness - Texas Gravel Series",
+      "date": "2027-04-03",
+      "city": "Gainesville",
+      "state": "TX",
+      "lat": 33.6248484,
+      "lon": -97.142753,
+      "url": "https://runsignup.com/Race/TX/Gainesville/GravelSweetness",
+      "blurb": "Amazing Gravel. Amazing Pie. Come Join Us! The Course Vibe Get ready for a true Texas gravel experience. The routes are primarily on public gravel roads that demand respect. A road bike is NOT appropriate for this event. You will need equipment capable of handling rugged, unpaved terrain. Please remember: the roads are",
+      "dist": [
+        45,
+        63,
+        80
+      ],
+      "cost": [
+        50,
+        75
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.68,
+      "id": "gravel-sweetness-texas-gravel-series-tx",
+      "profile": "rollers",
+      "s": [
+        0,
+        100,
+        0
+      ],
+      "deadline": "2027-04-03",
+      "support": 1,
+      "diff": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01",
+      "needsReview": true
     },
     {
       "name": "Bedrock Valley Gravel Ride",
@@ -648,7 +923,7 @@
       "source": "runsignup",
       "confidence": 0.85,
       "id": "bedrock-valley-gravel-ride-ca",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "redlands",
@@ -716,6 +991,61 @@
       "needsReview": true
     },
     {
+      "name": "Flat Bastard Gravel Grind",
+      "date": "2027-04-10",
+      "city": "Welsh",
+      "state": "LA",
+      "lat": 30.2368977,
+      "lon": -92.8221303,
+      "url": "https://runsignup.com/Race/LA/Welsh/FlatBastardGravelGrind",
+      "blurb": "Forget the mountains. Forget the climbing. Out here, the road keeps rolling, the miles keep coming, and there’s nowhere to hide. Welcome to the Flat Bastard Gravel Grind, a Southwest Louisiana gravel event built for riders who know that flat doesn’t mean easy. Starting and finishing at Sportsman’s Park in Welsh, Louisi",
+      "dist": [
+        37,
+        65
+      ],
+      "cost": [
+        40,
+        50
+      ],
+      "type": "road-race",
+      "source": "runsignup",
+      "confidence": 0.7,
+      "id": "flat-bastard-gravel-grind-la",
+      "profile": "flat",
+      "deadline": "2027-02-14",
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "RedBud Ride",
+      "date": "2027-04-10",
+      "city": "London",
+      "state": "KY",
+      "lat": 37.1283343,
+      "lon": -84.0835576,
+      "url": "https://www.redbudride.com",
+      "blurb": "The Redbud Ride is an annual bicycle ride that starts in beautiful downtown London, KY and stretches throughout the surrounding areas. This ride is a must do for cycling enthusiasts, professionals, century riders and amateurs alike. The Redbud Ride has been chosen as the \"Best Century Ride in America\" by Active",
+      "dist": [
+        24,
+        100
+      ],
+      "cost": [
+        65,
+        65
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.7,
+      "id": "redbud-ride-ky",
+      "tags": [
+        "ride"
+      ],
+      "profile": "rollers",
+      "deadline": "2027-01-31",
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
       "name": "South Jersey Gravel Grinder",
       "date": "2027-04-11",
       "city": "Milmay",
@@ -746,7 +1076,43 @@
       "support": 3,
       "aid": 2,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Montana Gravel Challenge",
+      "date": "2027-04-16",
+      "city": "Huson",
+      "state": "MT",
+      "lat": 47.0313108,
+      "lon": -114.3273412,
+      "url": "https://runsignup.com/Race/MT/Huson/MontanaHellRide",
+      "blurb": "Event Address 18450 Six mile road Huson, MT 59846 The Montana Gravel Challenge 2027! We are proud to host the three-day, three-stage event, with mass starts and categories for all ages and abilities. HIGHLIGHTS Competitive Male only Peleton Competitive Female/Non Binary only Peleton - 5 minutes later on Saturday and Su",
+      "dist": [
+        11,
+        59
+      ],
+      "cost": [
+        30,
+        225
+      ],
+      "type": "road-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "montana-gravel-challenge-mt",
+      "gain": 3000,
+      "profile": "rollers",
+      "s": [
+        60,
+        40,
+        0
+      ],
+      "deadline": "2027-04-16",
+      "support": 2,
+      "aid": 1,
+      "lodging": "On-site camping and trailer camping allowed at venue (Big Sky Brewery property); City Center Motel in downtown Missoula recommended for indoor lodging.",
+      "diff": 2,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "barry-roubaix",
@@ -897,7 +1263,7 @@
       "aid": 1,
       "cutoff": "2:00PM CDT",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "diff": 2
     },
     {
@@ -919,7 +1285,7 @@
       "id": "coal-miner-s-gravel-ks",
       "profile": "flat",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true,
       "deadline": "2027-04-13"
     },
@@ -942,7 +1308,7 @@
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.55,
+      "confidence": 0.56,
       "id": "pedal-for-paratroopers-nc",
       "tags": [
         "charity"
@@ -951,8 +1317,14 @@
       "aid": 2,
       "support": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08",
-      "needsReview": true
+      "lastSeen": "2027-01-01",
+      "needsReview": true,
+      "profile": "rollers",
+      "s": [
+        100,
+        0,
+        0
+      ]
     },
     {
       "name": "SHOW ME MO GRAVEL SERIES",
@@ -972,7 +1344,7 @@
       "confidence": 0.5,
       "id": "show-me-mo-gravel-series-mo",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -997,17 +1369,17 @@
       "confidence": 0.85,
       "id": "2027-granfondo-san-diego-ca",
       "gain": 6600,
-      "profile": "rollers",
+      "profile": "lumpy",
       "support": 4,
       "aid": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "s": [
         100,
         0,
         0
       ],
-      "diff": 2
+      "diff": 3
     },
     {
       "id": "rasputitsa",
@@ -1094,7 +1466,12 @@
       "url": "https://www.intermountaincup.com/races/cliffrose-high-desert-classic",
       "blurb": "Welcome to the Cliffrose High Desert Classic, an exciting new stop in the Intermountain Cup XC Series just north of St. George, Utah! Nestled along the foothills of the Pine Valley Mountains, the Cliffrose Trail System delivers a thrilling combination of rugged lava rock, technical singletrack, and fast, flowing descen",
       "dist": [
-        6.5
+        1.7,
+        3.6,
+        6.4,
+        12.8,
+        19.2,
+        25.75
       ],
       "cost": [
         35,
@@ -1116,7 +1493,7 @@
       "lodging": "St. George, UT (no on-site lodging mentioned)",
       "diff": 2,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Arctic Bicycle Club Season",
@@ -1140,7 +1517,7 @@
       "confidence": 0.51,
       "id": "arctic-bicycle-club-season-ak",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -1174,7 +1551,7 @@
       "lodging": "Riders can take a shuttle bus back to Oakland Tech, a private vehicle, or Amtrak back to Oakland/Jack London Square.",
       "diff": 2,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Rise Up Racing's 5th Annual Happy Valley Preview Ride",
@@ -1194,8 +1571,69 @@
       "confidence": 0.51,
       "id": "rise-up-racing-s-5th-annual-happy-valley-pr-pa",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
+    },
+    {
+      "name": "Highlands Gravel Classic",
+      "date": "2027-04-24",
+      "city": "Goshen",
+      "state": "AR",
+      "lat": 36.1011886,
+      "lon": -93.9913099,
+      "url": "https://runsignup.com/Race/AR/Goshen/HighlandsGravelClassic",
+      "blurb": "The Highlands Gravel Classic is the first of two qualifiers in the USA for the UCI Gravel World Series (GWS) . The GWS will include both new and existing events from around the world to qualify competitors to attend the world championships in Nice, France. Selection for the world championships will be based upon age gr",
+      "dist": [
+        54,
+        68
+      ],
+      "cost": [
+        95,
+        110
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.53,
+      "id": "highlands-gravel-classic-ar",
+      "deadline": "2027-03-03",
+      "enriched": true,
+      "lastSeen": "2027-01-01",
+      "needsReview": true
+    },
+    {
+      "name": "Ride the Plains",
+      "date": "2027-04-24",
+      "city": "Strawberry Plains",
+      "state": "TN",
+      "lat": 36.0631414,
+      "lon": -83.686011,
+      "url": "https://runsignup.com/Race/TN/StrawberryPlains/RidethePlains",
+      "blurb": "The 18th annual Ride the Plains is a scenic road tour of Jefferson Co, offering 13, 25, 33, 55, 66, and 80 mile fully supported ride options, all starting from Rush Strong School in Strawberry Plains. Super light traffic and beautiful scenery highlight this rolling trek through “the Plains”. All skill level cyclists ar",
+      "dist": [
+        62,
+        62
+      ],
+      "cost": [
+        40,
+        40
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.71,
+      "id": "ride-the-plains-tn",
+      "tags": [
+        "ride"
+      ],
+      "profile": "rollers",
+      "s": [
+        100,
+        0,
+        0
+      ],
+      "support": 4,
+      "aid": 5,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Pedal for Paws",
@@ -1230,7 +1668,7 @@
       "support": 4,
       "aid": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true,
       "deadline": "2027-01-31",
       "cutoff": "1:00PM CDT",
@@ -1250,12 +1688,12 @@
         100
       ],
       "cost": [
-        25,
+        30,
         70
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.76,
+      "confidence": 0.78,
       "id": "natchez-trace-century-ride-ms",
       "profile": "rollers",
       "s": [
@@ -1269,7 +1707,8 @@
       "cutoff": "3:00 PM CDT",
       "diff": 2,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01",
+      "lodging": "Hotel discounts to be posted; hotel partners arranged through Explore Ridgeland Tourism office."
     },
     {
       "name": "The Steel Dynamics Garbage Mountain Gravel Grinder",
@@ -1289,7 +1728,7 @@
       "confidence": 0.5,
       "id": "the-steel-dynamics-garbage-mountain-gravel-in",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -1310,7 +1749,7 @@
       "confidence": 0.5,
       "id": "ec3-tri-county-ice-cream-classic-century-ce-md",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -1346,7 +1785,7 @@
       "cutoff": "2:30 PM",
       "diff": 2,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Grizzly Peak Century Ride",
@@ -1381,7 +1820,7 @@
       "aid": 4,
       "diff": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "2027 TD Five Boro Bike Tour: Team Answer the Call",
@@ -1402,7 +1841,7 @@
       ],
       "type": "road-race",
       "source": "runsignup",
-      "confidence": 0.73,
+      "confidence": 0.76,
       "id": "2027-td-five-boro-bike-tour-team-answer-the-ny",
       "profile": "rollers",
       "s": [
@@ -1414,7 +1853,9 @@
       "support": 4,
       "aid": 5,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01",
+      "lodging": "Hotel Planner partnership for Tour weekend accommodations",
+      "diff": 2
     },
     {
       "name": "Wednesday Night Mountain Bike Race Series",
@@ -1444,9 +1885,10 @@
         100
       ],
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true,
-      "support": 1
+      "support": 1,
+      "deadline": "2027-05-05"
     },
     {
       "name": "Head For The Hills Bike Rally",
@@ -1478,7 +1920,7 @@
       "support": 4,
       "diff": 2,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true,
       "cost": [
         1,
@@ -1509,7 +1951,7 @@
       "profile": "mountain",
       "deadline": "2027-03-13",
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Blackwater Century",
@@ -1543,7 +1985,7 @@
       "diff": 2,
       "support": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "gravel-locos",
@@ -1602,7 +2044,7 @@
       "confidence": 0.5,
       "id": "vino-fondo-and-grindo-fondo-gran-fondos-mo",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -1620,16 +2062,52 @@
       ],
       "type": "road-race",
       "source": "runsignup",
-      "confidence": 0.7,
+      "confidence": 0.71,
       "id": "cheaha-challenge-gran-fondo-al",
       "tags": [
         "charity"
       ],
       "profile": "mountain",
       "aid": 12,
-      "support": 5,
+      "support": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01",
+      "s": [
+        100,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Sturgis KY Bicycle Tour",
+      "date": "2027-05-15",
+      "city": "Sturgis",
+      "state": "KY",
+      "lat": 37.5467136,
+      "lon": -87.983914,
+      "url": "https://runsignup.com/Race/KY/Sturgis/SturgisKYBicycleTour",
+      "blurb": "Three Beautiful Routes 63-Miles with 2400 feet of climb. Travels along the Ohio River and the beautiful Countryside. Three reststops along the route. 31-Miles with 1200 feet of climb. One reststop at the midway point. 17.5-Miles with 560 feet of climb. One reststop at the midway point.",
+      "dist": [
+        18,
+        63
+      ],
+      "cost": [
+        50,
+        50
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "sturgis-ky-bicycle-tour-ky",
+      "tags": [
+        "ride"
+      ],
+      "gain": 2400,
+      "profile": "rollers",
+      "deadline": "2027-05-15",
+      "aid": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Southwest Idaho Gravel",
@@ -1642,13 +2120,13 @@
       "blurb": "High-Desert Gravel. Real Backcountry. Join us for the inaugural SWIG (Southwest Idaho Gravel)—a single-day endurance gravel race taking riders deep into Southwest Idaho’s rugged public lands. Built for riders who want big landscapes, real climbing, and an authentic day on the bike, SWIG pairs high-desert terrain with a",
       "dist": [
         40,
-        95
+        94
       ],
       "type": "gravel-race",
       "source": "runsignup",
       "confidence": 0.85,
       "id": "southwest-idaho-gravel-id",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Ride Around Kent County",
@@ -1665,7 +2143,7 @@
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.55,
+      "confidence": 0.7,
       "id": "ride-around-kent-county-mi",
       "tags": [
         "ride"
@@ -1681,8 +2159,7 @@
       "diff": 3,
       "support": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08",
-      "needsReview": true
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "OUTLAW GRAVEL",
@@ -1707,7 +2184,13 @@
       "support": 3,
       "diff": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01",
+      "s": [
+        0,
+        100,
+        0
+      ],
+      "deadline": "2027-01-17"
     },
     {
       "name": "Cycle of Hope",
@@ -1735,7 +2218,7 @@
       ],
       "deadline": "2027-01-14",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -1757,22 +2240,23 @@
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.73,
+      "confidence": 0.74,
       "id": "tour-de-south-jersey-terra-nonno-ride-nj",
       "tags": [
         "ride"
       ],
       "profile": "flat",
-      "support": 4,
+      "support": 3,
       "aid": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "s": [
         80,
         10,
         10
       ],
-      "deadline": "2027-05-22"
+      "deadline": "2027-05-22",
+      "diff": 2
     },
     {
       "id": "iron-horse",
@@ -1834,7 +2318,7 @@
         "ride"
       ],
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true,
       "support": 3,
       "cost": [
@@ -1862,7 +2346,7 @@
       "id": "le-grand-du-nord-gravel-classic-mn",
       "deadline": "2027-01-02",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -1889,12 +2373,72 @@
         100,
         0
       ],
-      "aid": 4,
+      "aid": 3,
       "cutoff": "8:00 PM MDT (12-hour window from 8 AM start)",
       "support": 3,
       "diff": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01",
+      "lodging": "Theodore Roosevelt Medora Foundation is official lodging partner; Dry Creek Hideaway also available; hotels in Dickinson (~30 min away)"
+    },
+    {
+      "name": "Nordic-Tex Heat Waves - Texas Gravel Series",
+      "date": "2027-05-29",
+      "city": "Gainesville",
+      "state": "TX",
+      "lat": 33.6248484,
+      "lon": -97.142753,
+      "url": "https://runsignup.com/Race/TX/Gainesville/NordicTexHeatWavesTexasGravelSeries",
+      "blurb": "Gravel Waves is our most requested timed format and IT IS BACK!!!! Nordic-Tex Heat Waves: The 62-Mile Gravel Waves Format Presented in collaboration with Jonas Orset (Nordic Trailblazer) and the Texas Gravel Series, Nordic-Tex Heat Waves launches from Gainesville, Texas right between Gravel Locos and Unbound Gravel on",
+      "dist": [
+        62
+      ],
+      "cost": [
+        75,
+        75
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.78,
+      "id": "nordic-tex-heat-waves-texas-gravel-series-tx",
+      "profile": "rollers",
+      "deadline": "2027-05-29",
+      "support": 2,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Bonnie & Clyde Ambush Gravel & Run",
+      "date": "2027-05-29",
+      "city": "Gibsland",
+      "state": "LA",
+      "lat": 32.5440413,
+      "lon": -93.0529398,
+      "url": "https://runsignup.com/Race/LA/Gibsland/BonnieClydeAmbushRideRun",
+      "blurb": "Race starts in downtown Gibsland, LA the morning of their annual festival. The festival has a parade, 4 reenactments of the shooting (3 downtown 1 at the site), vendors, food trucks lots of Bonnie Clyde history. The Ambush museum will be open is great for true crime enthusiasts American history buffs. Bike race is a ti",
+      "dist": [
+        2,
+        68
+      ],
+      "cost": [
+        35,
+        55
+      ],
+      "type": "road-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "bonnie-clyde-ambush-gravel-run-la",
+      "gain": 2700,
+      "profile": "rollers",
+      "s": [
+        50,
+        30,
+        20
+      ],
+      "deadline": "2027-05-29",
+      "diff": 2,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Wheeling Heritage Trail Bicycle Tour",
@@ -1915,7 +2459,7 @@
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.71,
+      "confidence": 0.73,
       "id": "wheeling-heritage-trail-bicycle-tour-wv",
       "tags": [
         "ride"
@@ -1924,7 +2468,7 @@
       "support": 3,
       "aid": 2,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "diff": 2,
       "s": [
         50,
@@ -2008,7 +2552,7 @@
       ],
       "cutoff": "2:00 PM",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "diff": 2,
       "support": 2,
       "deadline": "2027-06-05"
@@ -2037,7 +2581,7 @@
       "deadline": "2027-06-05",
       "aid": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -2068,7 +2612,7 @@
       "support": 4,
       "lodging": "Special hotel rates offered for participants staying overnight in the Ventnor area.",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "deadline": "2027-01-04",
       "cutoff": "4:00PM EDT"
     },
@@ -2128,7 +2672,7 @@
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.73,
+      "confidence": 0.74,
       "id": "bike-the-coast-ca",
       "tags": [
         "ride"
@@ -2142,7 +2686,7 @@
       "support": 3,
       "aid": 1,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "cost": [
         45,
         85
@@ -2170,7 +2714,7 @@
       "support": 4,
       "lodging": "On-site camping available; lodging options listed on event website",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "diff": 3,
       "aid": 3
     },
@@ -2199,7 +2743,42 @@
       "profile": "lumpy",
       "support": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Loudoun 1725 Gravel Grinder",
+      "date": "2027-06-13",
+      "city": "Middleburg",
+      "state": "VA",
+      "lat": 38.9690189,
+      "lon": -77.7355056,
+      "url": "https://runsignup.com/Race/VA/Middleburg/Loudoun1725GravelGrinder",
+      "blurb": "The Loudoun 1725 Gravel Grinder, a scenic bike ride along historic gravel roads in Northern Virginia, returns on June 13, 2027! Located east of the Blue Ridge, in lush Loudoun Valley, these crushed rock roadways meander through awe inspiring beauty, past stone walls, grand estates, horse farms, wineries, bubbling creek",
+      "dist": [
+        40,
+        80
+      ],
+      "cost": [
+        70,
+        90
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "loudoun-1725-gravel-grinder-va",
+      "gain": 5000,
+      "profile": "rollers",
+      "s": [
+        5,
+        95,
+        0
+      ],
+      "deadline": "2027-01-01",
+      "support": 4,
+      "lodging": "Block room rates will be announced in early 2027.",
+      "diff": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "CHAFE 150 Gran Fondo",
@@ -2248,7 +2827,7 @@
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.55,
+      "confidence": 0.85,
       "id": "pedal-across-lower-michigan-palm-mi",
       "tags": [
         "ride"
@@ -2257,8 +2836,7 @@
       "support": 4,
       "aid": 1,
       "enriched": true,
-      "lastSeen": "2026-12-08",
-      "needsReview": true,
+      "lastSeen": "2027-01-01",
       "cost": [
         25,
         210
@@ -2301,7 +2879,7 @@
       "lodging": "Hotels and lodging information available on the event website under 'Hotels & Lodging'.",
       "diff": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Big Sky Gravel",
@@ -2320,7 +2898,10 @@
       "source": "runsignup",
       "confidence": 0.85,
       "id": "big-sky-gravel-mt",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01",
+      "profile": "mountain",
+      "aid": 4,
+      "enriched": true
     },
     {
       "name": "KeyBank Gran Fondo",
@@ -2343,7 +2924,7 @@
         "charity"
       ],
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -2367,8 +2948,63 @@
         "ride"
       ],
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
+    },
+    {
+      "name": "myTEAM TRIUMPH West MI - GR Gran Fondo -- Captain & Angel Registration",
+      "date": "2027-06-26",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "lat": 42.9632425,
+      "lon": -85.6678639,
+      "url": "https://runsignup.com/Race/MI/GrandRapids/MyTEAMTRIUMPHWestMIGRGranFondoCaptainAngelRegistration",
+      "blurb": "The KeyBank Gran Fondo 40-mile route will follow the beautiful twists, turns, villages and farm roads that run along the Grand River valley. Challenging, fast, casual or just plain fun, this beautiful rolling route shares many of the same features of the 80-mile route in a length that will suit a wide range of cyclists",
+      "dist": [
+        40,
+        40
+      ],
+      "cost": [
+        25,
+        25
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.7,
+      "id": "myteam-triumph-west-mi-gr-gran-fondo-captai-mi",
+      "profile": "rollers",
+      "deadline": "2027-06-23",
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Tour de Rocky Top",
+      "date": "2027-07-03",
+      "city": "Townsend",
+      "state": "TN",
+      "lat": 35.6753657,
+      "lon": -83.7557282,
+      "url": "https://runsignup.com/Race/TN/Townsend/TourdeRockyTop",
+      "blurb": "Welcome to the Tour de Rocky Top, the Knoxville area's largest cycling event. After 18 years at Barley's, Race Day Events is returning for the third year to Peaceful Side Social in Townsend. With the 2026 TdRT hampered by rain, the 2027 will be referred to as Tour de Rocky Top 20.2. The same great Blount and Se",
+      "dist": [
+        88,
+        88
+      ],
+      "cost": [
+        50,
+        85
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.74,
+      "id": "tour-de-rocky-top-tn",
+      "profile": "lumpy",
+      "deadline": "2027-07-02",
+      "support": 4,
+      "aid": 5,
+      "diff": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "crusher",
@@ -2422,7 +3058,7 @@
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.7,
+      "confidence": 0.71,
       "id": "ride-across-wisconsin-wi",
       "tags": [
         "ride"
@@ -2433,9 +3069,79 @@
         50,
         0
       ],
-      "aid": 11,
+      "aid": 10,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01",
+      "lodging": "Partnered hotels in Eau Claire and Wausau listed on the event lodging page."
+    },
+    {
+      "name": "San Mar's The Great Bicycle Tour - TGBT XL",
+      "date": "2027-07-10",
+      "city": "Boonsboro",
+      "state": "MD",
+      "lat": 39.506926,
+      "lon": -77.6522171,
+      "url": "https://sanmartgbt.org/",
+      "blurb": "A fully supported four-day ride on the C O Canal. Join us for a family-friendly cycling adventure from Cumberland, MD to Mile Marker 0 in Washington, DC. 184.5 miles of no hills, no headwinds and no cars. Plenty of food, lots of support, ride at your own pace, well organized. This is the 40th annual benefit ride for Sa",
+      "dist": [
+        97,
+        185
+      ],
+      "cost": [
+        86,
+        86
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.76,
+      "id": "san-mar-s-the-great-bicycle-tour-tgbt-xl-md",
+      "tags": [
+        "charity"
+      ],
+      "profile": "flat",
+      "s": [
+        0,
+        0,
+        100
+      ],
+      "deadline": "2027-05-31",
+      "support": 5,
+      "aid": 12,
+      "lodging": "Camp fees paid for first two nights or transportation to nearby hotels; hotel provided on third night",
+      "diff": 1,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Get Lost Gravel",
+      "date": "2027-07-11",
+      "city": "Hamilton",
+      "state": "MT",
+      "lat": 46.2472045,
+      "lon": -114.1555462,
+      "url": "https://runsignup.com/Race/MT/Hamilton/GetLostGravel",
+      "blurb": "Welcome to Get Lost Gravel! With all proceeds going to charity and offering world-class gravel loops in the Bitterroot Valley, Get Lost Gravel offers an opportunity for everyone to find adventure. Come race to win the Copper King's Mug or just to experience the finest Montana gravel has to offer! ~Proud partner of",
+      "dist": [
+        32,
+        83
+      ],
+      "cost": [
+        100,
+        125
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "get-lost-gravel-mt",
+      "gain": 6100,
+      "profile": "mountain",
+      "deadline": "2027-03-31",
+      "support": 4,
+      "aid": 3,
+      "lodging": "Free on-site dry camping available for RVs, vans, and tent spaces; numerous paid and dispersed camping opportunities in the valley via the Forest Service.",
+      "diff": 4,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "stp",
@@ -2475,6 +3181,41 @@
       "source": "manual:seed",
       "lastSeen": "2026-08-01",
       "confidence": 0.6
+    },
+    {
+      "name": "2027 Hell of the North Texas - Texas Gravel Series",
+      "date": "2027-07-18",
+      "city": "Paris",
+      "state": "TX",
+      "lat": 33.6617962,
+      "lon": -95.555513,
+      "url": "https://runsignup.com/Race/TX/Paris/HellOfTheNorthTexas2027",
+      "blurb": "Hell of the North Texas - A Texas Gravel Series Event They have Cobblestones. We have the NETT. Inspired by the most legendary one-day race in the world—Paris-Roubaix (aka \"The Hell of the North\")—we bring you a Texas-sized tribute rooted in our very own Paris. Staging from Paris, Texas, this event utilizes sig",
+      "dist": [
+        30,
+        45,
+        75,
+        110
+      ],
+      "cost": [
+        50,
+        75
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.8,
+      "id": "2027-hell-of-the-north-texas-texas-gravel-s-tx",
+      "profile": "rollers",
+      "s": [
+        40,
+        50,
+        10
+      ],
+      "deadline": "2027-07-18",
+      "support": 2,
+      "aid": 2,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "ragbrai",
@@ -2571,8 +3312,39 @@
       "confidence": 0.5,
       "id": "2027-pierre-s-hole-50-100-mountain-bike-rac-wy",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
+    },
+    {
+      "name": "Lake Ripley Ride 2027",
+      "date": "2027-07-31",
+      "city": "Cambridge",
+      "state": "WI",
+      "lat": 43.0038217,
+      "lon": -89.0176795,
+      "url": "https://cambridgecap.net/special-events/lrr",
+      "blurb": "Clip in, gear up, and hit the quiet country roads of southern Wisconsin! Whether you’re out for a breezy morning spin or ready to test your legs, the Lake Ripley Ride has a route with your name on it: 18-Mile Cruise: Flat, friendly, and built for the whole family. 40-Mile Roller: Scenic curves and just enough hills to",
+      "dist": [
+        18,
+        62
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.71,
+      "id": "lake-ripley-ride-2027-wi",
+      "tags": [
+        "ride"
+      ],
+      "profile": "rollers",
+      "s": [
+        100,
+        0,
+        0
+      ],
+      "support": 3,
+      "aid": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Guts Gravel Glory (GGG )",
@@ -2606,7 +3378,7 @@
       "aid": 1,
       "cutoff": "3 hours to start last lap",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "diff": 2
     },
     {
@@ -2639,7 +3411,7 @@
       "aid": 7,
       "cutoff": "75-mile route cut-off at 10:30AM at Mile 30; all routes close at 2:30PM",
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Fast Fitty Gravel Road Race",
@@ -2655,8 +3427,8 @@
         54
       ],
       "cost": [
-        70,
-        70
+        50,
+        60
       ],
       "type": "gravel-race",
       "source": "runsignup",
@@ -2669,7 +3441,7 @@
         0
       ],
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Tour De Donut",
@@ -2689,8 +3461,39 @@
       "confidence": 0.5,
       "id": "tour-de-donut-oh",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
+    },
+    {
+      "name": "Garden City Gravel",
+      "date": "2027-08-21",
+      "city": "Huson",
+      "state": "MT",
+      "lat": 47.0313108,
+      "lon": -114.3273412,
+      "url": "https://runsignup.com/Race/MT/Huson/GardenCityGravel",
+      "blurb": "We are excited to offer another year of this instant classic gravel event! Garden City Gravel will take you through the same course as years past. Headquartered in the 9 Mile Valley, west of Missoula, this route shows you the best of our gravel riding. New for this year we have pushed the date back to a summer event an",
+      "dist": [
+        55,
+        110
+      ],
+      "cost": [
+        75,
+        100
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "garden-city-gravel-mt",
+      "gain": 7816,
+      "profile": "mountain",
+      "deadline": "2027-08-21",
+      "support": 3,
+      "aid": 2,
+      "lodging": "Free dry camping (no hookups) at race start; City Center Motel in downtown Missoula available as indoor option.",
+      "diff": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Big Bull Falls Grand Fondo",
@@ -2719,11 +3522,97 @@
       "profile": "rollers",
       "support": 4,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true,
       "aid": 3,
       "diff": 2,
       "deadline": "2027-05-05"
+    },
+    {
+      "name": "Lyons-Heart Gravel Classic - Premier Gravel Bike Race in Mandan, North Dakota",
+      "date": "2027-08-28",
+      "city": "Mandan",
+      "state": "ND",
+      "lat": 46.826415,
+      "lon": -100.889704,
+      "url": "https://runsignup.com/Race/ND/Mandan/LyonsHeartGravelClassic",
+      "blurb": "Lyons-Heart Gravel Classic • Mandan, North Dakota New Date! Saturday, August 28, 2027 A premier gravel cycling experience through the heart of North Dakota's Northern Great Plains. Choose your challenge: a 35-mile non-competitive ride, 65-mile race, or the ultimate 100-mile test of endurance. This year, we're b",
+      "dist": [
+        35,
+        100
+      ],
+      "cost": [
+        60,
+        150
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.71,
+      "id": "lyons-heart-gravel-classic-premier-gravel-b-nd",
+      "profile": "rollers",
+      "deadline": "2027-08-11",
+      "aid": 1,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Tour De Mater",
+      "date": "2027-08-28",
+      "city": "Rutledge",
+      "state": "TN",
+      "lat": 36.2808512,
+      "lon": -83.51477,
+      "url": "https://runsignup.com/Race/TN/Rutledge/TourDeMater",
+      "blurb": "Benefit Bicycle Ride to fund children charities and the Shop With a Cop Program. This ride will have Police Assistance throughout the County with plenty of rest stops and Lunch provided to all riders at the finish. Please come and support a great cause while riding and viewing some of the famous Tomato growing area of",
+      "dist": [
+        62,
+        62
+      ],
+      "cost": [
+        43,
+        43
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.74,
+      "id": "tour-de-mater-tn",
+      "tags": [
+        "charity"
+      ],
+      "profile": "bigclimb",
+      "deadline": "2027-05-31",
+      "support": 4,
+      "aid": 3,
+      "diff": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Cranky Monkey Mountain Bike Race",
+      "date": "2027-08-29",
+      "city": "Upper Marlboro",
+      "state": "MD",
+      "lat": 38.8162451,
+      "lon": -76.751708,
+      "url": "https://runsignup.com/Race/MD/UpperMarlboro/CrankyMonkeyMountainBikeRace",
+      "blurb": "Cranky Monkey Mountain Bike Race The Cranky Monkey returns to Rosaryville State Park in 2027! Join us for an awesome day of bike racing and community. Race Date: Sunday August 29, 2027 (rain date 9/26) Race Courses: 4 XC courses varying in length from about 6 miles miles to over 30 miles. See course notes below for cou",
+      "dist": [
+        6,
+        32
+      ],
+      "cost": [
+        35,
+        45
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "cranky-monkey-mountain-bike-race-md",
+      "gain": 2200,
+      "profile": "rollers",
+      "deadline": "2027-01-01",
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Road Race for Education",
@@ -2760,13 +3649,13 @@
       ],
       "type": "gravel-race",
       "source": "runsignup",
-      "confidence": 0.69,
+      "confidence": 0.7,
       "id": "rampart-rager-gravel-co",
       "profile": "mountain",
       "aid": 1,
       "enriched": true,
-      "lastSeen": "2026-12-08",
-      "needsReview": true
+      "lastSeen": "2027-01-01",
+      "support": 3
     },
     {
       "name": "C3 Rolling Donuts ride",
@@ -2797,7 +3686,7 @@
       "support": 3,
       "aid": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "cost": [
         25,
         25
@@ -2820,11 +3709,16 @@
       ],
       "type": "road-century",
       "source": "runsignup",
-      "confidence": 0.5,
+      "confidence": 0.53,
       "id": "covington-century-ride-ga",
       "enriched": true,
-      "lastSeen": "2026-08-24",
-      "needsReview": true
+      "lastSeen": "2027-01-01",
+      "needsReview": true,
+      "cost": [
+        85,
+        85
+      ],
+      "deadline": "2027-03-12"
     },
     {
       "name": "The Dirty Mitten Gravel Bike Race",
@@ -2833,7 +3727,7 @@
       "state": "MI",
       "lat": 42.7130889,
       "lon": -85.4619599,
-      "url": "https://boundlessrr.co/the-dirty-mitten-gravel-bike-race/",
+      "url": "https://thedirtymittengravelbike.com/",
       "blurb": "The Dirty Mitten is a great early fall race and a proud member of the Boundless RR Co. Grand Prix and a premier event for the I Love Gravel Racing Series . The race starts and ends at the YMCA’s Camp Manitou-Lin in Middleville, MI. Situated halfway between Grand Rapids and Kalamazoo, it’s a convenient venue for just ab",
       "dist": [
         10,
@@ -2841,10 +3735,75 @@
       ],
       "type": "gravel-race",
       "source": "runsignup",
-      "confidence": 0.5,
+      "confidence": 0.85,
       "id": "the-dirty-mitten-gravel-bike-race-mi",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
+      "gain": 1835,
+      "profile": "rollers",
+      "s": [
+        20,
+        75,
+        5
+      ],
+      "deadline": "2027-09-11",
+      "support": 3,
+      "aid": 1,
+      "lodging": "YMCA Camp Manitou-Lin, Middleville, Michigan",
+      "diff": 2
+    },
+    {
+      "name": "Salida Bike Fest",
+      "date": "2027-09-18",
+      "city": "Salida",
+      "state": "CO",
+      "lat": 38.5371195,
+      "lon": -105.990968,
+      "url": "https://www.shiftevents.org/",
+      "blurb": "Salida, Colorado. One weekend, two very good reasons to bring a bike. Saturday is the 76 miles or kilometers of gravel that's remote, beautiful, and ridden by few. Sunday is Banana Belt, a proper MTB throwdown on 35 miles of sweet singletrack. Ride one, or do both and earn your nap. Marked courses? Aid stations? Lu",
+      "dist": [
+        35,
+        76
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.5,
+      "id": "salida-bike-fest-co",
+      "tags": [
+        "ride"
+      ],
+      "enriched": true,
+      "lastSeen": "2027-01-01",
+      "needsReview": true
+    },
+    {
+      "name": "Goldilocks Women's Bike Ride",
+      "date": "2027-09-18",
+      "city": "Mona",
+      "state": "UT",
+      "lat": 39.8160656,
+      "lon": -111.85549,
+      "url": "https://goldilockscycling.com",
+      "blurb": "Goldilocks is a fully supported, non-competitive, crazy fun bike ride for women and girls! Starting and finishing at the scenic Young Living Lavender Farm (3700 Old Hwy 91, Mona, UT 84645), our routes showcase the best of Utah and Juab Counties—including Nephi country roads, Mona Reservoir , the incredible Goshen Canyo",
+      "dist": [
+        100,
+        100
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.69,
+      "id": "goldilocks-women-s-bike-ride-ut",
+      "tags": [
+        "charity"
+      ],
+      "profile": "rollers",
+      "s": [
+        100,
+        0,
+        0
+      ],
+      "enriched": true,
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -2861,7 +3820,7 @@
         300
       ],
       "cost": [
-        100,
+        107,
         107
       ],
       "type": "road-century",
@@ -2869,16 +3828,16 @@
       "confidence": 0.85,
       "id": "iwp-ride-against-suicide-2027-mn",
       "tags": [
-        "charity"
+        "ride"
       ],
-      "gain": 11000,
+      "gain": 11327,
       "profile": "rollers",
       "deadline": "2027-09-01",
-      "support": 5,
+      "support": 4,
       "lodging": "Hotel lodging included for Full Tour participants.",
       "diff": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Albany Ride for Missing Children",
@@ -2905,10 +3864,39 @@
         "charity"
       ],
       "support": 4,
-      "aid": 10,
+      "aid": 8,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
+    },
+    {
+      "name": "Mountains to the Desert Classic",
+      "date": "2027-09-25",
+      "city": "Telluride",
+      "state": "CO",
+      "lat": 37.9374939,
+      "lon": -107.812285,
+      "url": "http://www.m2dclassic.com",
+      "blurb": "The Mountains to the Desert Classic (M2D) is celebrating its 23rd anniversary as the primary fundraising event for the Just For Kids Foundation ! M2D is a beloved local ride beginning in Telluride, Ridgway, or Norwood and finishing in Gateway, Colorado. Whether participants choose to ride 100 or 70 miles, they will exp",
+      "dist": [
+        73,
+        110
+      ],
+      "cost": [
+        75,
+        210
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.7,
+      "id": "mountains-to-the-desert-classic-co",
+      "tags": [
+        "charity"
+      ],
+      "profile": "mountain",
+      "deadline": "2027-09-25",
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "The Lone Wolf Gravel Race",
@@ -2933,7 +3921,7 @@
       "id": "the-lone-wolf-gravel-race-mi",
       "profile": "rollers",
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
     },
     {
@@ -2964,7 +3952,29 @@
       "lodging": "Camping available at Graner/Sugarloaf Bottoms start/finish area",
       "diff": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Rode to Hell Gravel Bike Race",
+      "date": "2027-10-03",
+      "city": "Chelsea",
+      "state": "MI",
+      "lat": 42.3180163,
+      "lon": -84.020224,
+      "url": "https://rodetohell.com/",
+      "blurb": "A NEW FALL FAVORITE GRAVEL EVENT: FALL COLORS, FOOD, BEER, LIVE MUSIC Chelsea, MI To Hell, MI (And Back). Rode To HELL is a gravel bike event consisting of three distances: 71 Mile, 41 Mile and 24 Mile. The event encompasses Jackson, Washtenaw, Livingston and Ingham Counties. A majority of the roads traveled will be gr",
+      "dist": [
+        22,
+        100
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "rode-to-hell-gravel-bike-race-mi",
+      "gain": 3337,
+      "profile": "rollers",
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Peak2Peak Mountain Bike Classic",
@@ -2973,7 +3983,7 @@
       "state": "MI",
       "lat": 44.520279,
       "lon": -85.943972,
-      "url": "https://boundlessrr.co/peak2peak-mountain-bike-classic/",
+      "url": "https://peak2peakclassic.com/",
       "blurb": "THE BEAUTIFUL COLORS, HARDWOOD AND PINE FORESTS, RAMBLING TWO-TRACKS AND FLOWING SINGLE-TRACKS WILL HAVE YOU HUMMING WHILE YOU RACE. This epic event is held in and around the beautiful and gently rolling terrain which surrounds Crystal Mountain and will start and finish right at the resort! Here are just a few of the g",
       "dist": [
         13,
@@ -2988,17 +3998,74 @@
       "confidence": 0.85,
       "id": "peak2peak-mountain-bike-classic-mi",
       "gain": 1910,
-      "profile": "rollers",
+      "profile": "mountain",
       "support": 3,
       "aid": 1,
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "s": [
         0,
         50,
         50
       ],
-      "diff": 2
+      "diff": 3,
+      "deadline": "2027-10-09",
+      "lodging": "Crystal Mountain resort venue in Thompsonville, Michigan"
+    },
+    {
+      "name": "Ride Santa Barbara 100",
+      "date": "2027-10-16",
+      "city": "Santa Barbara",
+      "state": "CA",
+      "lat": 34.4221319,
+      "lon": -119.702667,
+      "url": "http://ridesb100.com",
+      "blurb": "Ride Santa Barbara returns for its 16th year! RideSB100 offers four distinct courses to suit a range of cycling abilities – each course offering a world-class Santa Barbara cycling experience! ‍♂️ All courses start along the beach and follow the beautiful Santa Barbara beachfront before turning inland",
+      "dist": [
+        34,
+        100
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "ride-santa-barbara-100-ca",
+      "tags": [
+        "ride"
+      ],
+      "gain": 9700,
+      "profile": "mountain",
+      "s": [
+        100,
+        0,
+        0
+      ],
+      "support": 4,
+      "aid": 5,
+      "cutoff": "6:00 PM; Aid Station 2 by 11:30 AM, top of Gibraltar by 1:00 PM, Aid Station 4 by 3:00 PM, Aid Station 5 by 4:00 PM",
+      "diff": 4,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Lakeside Fall Fondo",
+      "date": "2027-10-16",
+      "city": "Jefferson City",
+      "state": "TN",
+      "lat": 36.122311,
+      "lon": -83.4923961,
+      "url": "https://racedayevents.net/trideltathon",
+      "blurb": "Race Day Events introduces its latest Fall ride, the Lakeside Fall Fondo in Jefferson County. Starting in downtown Jeff City, the LSFF follows in the footsteps of Barley's Fall Classic, Foothills Fondo, Baker Creek Fall Fondo, Lick Skillet Scramble in the quest for the perfect road ride to cap off the ride season.",
+      "dist": [
+        100,
+        100
+      ],
+      "type": "road-century",
+      "source": "runsignup",
+      "confidence": 0.5,
+      "id": "lakeside-fall-fondo-tn",
+      "enriched": true,
+      "lastSeen": "2027-01-01",
+      "needsReview": true
     },
     {
       "name": "Fenner Ride 2026",
@@ -3021,8 +4088,74 @@
         "ride"
       ],
       "enriched": true,
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2027-01-01",
       "needsReview": true
+    },
+    {
+      "name": "The EQUALIZER Gravel Race",
+      "date": "2027-10-23",
+      "city": "Marthasville",
+      "state": "MO",
+      "lat": 38.6284046,
+      "lon": -91.0572578,
+      "url": "https://runsignup.com/Race/MO/Marthasville/Equalizer",
+      "blurb": "The Equalizer Groad Gravel Race rolls out in 2026, Saturday morning, October 24th, from Marthasville Mo! The Equalizer is many things. Its the new and awesome 49 Mile Equalizer which all categories ride. Its also The USAC sanctioned MISSOURI GRAVEL STATE CHAMPIONSHIP! Finisher Medals, Podiums, 1,2,3rd awards and State",
+      "dist": [
+        49,
+        49
+      ],
+      "cost": [
+        79,
+        99
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.76,
+      "id": "the-equalizer-gravel-race-mo",
+      "profile": "rollers",
+      "s": [
+        40,
+        50,
+        10
+      ],
+      "deadline": "2027-10-20",
+      "support": 3,
+      "aid": 1,
+      "lodging": "Free primitive camping at KT Caboose and Wessel Park; hotel options in nearby Washington MO; STR and B&Bs in Augusta wine country.",
+      "diff": 2,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Smoking Tiger Gravel Race | Springfield, MO",
+      "date": "2027-10-23",
+      "city": "Rogersville",
+      "state": "MO",
+      "lat": 37.1173669,
+      "lon": -93.0569237,
+      "url": "https://runsignup.com/Race/MO/Rogersville/SmokingTigerGravelRaceSpringfieldMO",
+      "blurb": "Long ago, when tigers still smoked , only the bold dared wander into the hills. Welcome to the Smoking Tiger Gravel Race—a grassroots Ozarks gravel challenge rolling straight out of Point1 Manufacturing/EDI in Rogersville, MO, just outside Springfield. Expect relentless backroad gravel, punchy Ozark rollers, wide-open",
+      "dist": [
+        32,
+        73
+      ],
+      "cost": [
+        50,
+        70
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.71,
+      "id": "smoking-tiger-gravel-race-springfield-mo-mo",
+      "profile": "rollers",
+      "s": [
+        10,
+        90,
+        0
+      ],
+      "deadline": "2027-10-23",
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Tour De South Jersey: Ride The Tide With Slack Tide Brewing",
@@ -3055,7 +4188,7 @@
       "support": 2,
       "aid": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Borrego Time Trial Classic",
@@ -3089,7 +4222,34 @@
       "lodging": "Borrego Springs Resort, 1112 Tilting T Drive, Borrego Springs; group rate $119-129/night, code ULTRA26",
       "diff": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Old Florida Gravel",
+      "date": "2027-11-06",
+      "city": "Lake City",
+      "state": "FL",
+      "lat": 30.1894252,
+      "lon": -82.6394803,
+      "url": "https://clashendurance.com/pages/old-florida-gravel",
+      "blurb": "\"Old Florida\" describes a bygone era long before theme parks, mega-resorts, HOAs, and pickleball. Google it...it's actually a thing. These dirt roads will take you back in time. Live oak trees with Spanish moss hanging off their branches have been there for 100yrs. Cool crystal clear springs becon just minu",
+      "dist": [
+        3,
+        100
+      ],
+      "type": "road-race",
+      "source": "runsignup",
+      "confidence": 0.7,
+      "id": "old-florida-gravel-fl",
+      "profile": "flat",
+      "s": [
+        0,
+        80,
+        20
+      ],
+      "lodging": "On-site RV and primitive tent camping available at All-Tech Raceway through registration.",
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     },
     {
       "name": "Death Valley Century",
@@ -3126,7 +4286,43 @@
       "lodging": "Host hotel The Oasis At Death Valley at $245/night plus resort fees/taxes for standard two queens room (group rate expires September 28); RV resort, campground, and 9 NPS campgrounds also available; alternative hotels in Stovepipe Wells, Death Valley Junction, Beatty NV, and Pahrump NV.",
       "diff": 3,
       "enriched": true,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2027-01-01"
+    },
+    {
+      "name": "Gravel Grovel",
+      "date": "2027-11-13",
+      "city": "Norman",
+      "state": "IN",
+      "lat": 38.9525511,
+      "lon": -86.2749872,
+      "url": "https://www.dinoseries.com/gravel-grovel",
+      "blurb": "The race is the original gravel road race in Indiana. The 100k course has about 4300' of climbing, a mix of gravel and pavement with a few miles of trail. Grab some friends and do the all 2-3p 100k Relay with segments of 16-24ish miles.​ The 42mile course takes you through the pristine gravel of Charles C. Deam Wil",
+      "dist": [
+        30,
+        62
+      ],
+      "cost": [
+        25,
+        105
+      ],
+      "type": "gravel-race",
+      "source": "runsignup",
+      "confidence": 0.85,
+      "id": "gravel-grovel-in",
+      "gain": 4300,
+      "profile": "lumpy",
+      "s": [
+        20,
+        75,
+        5
+      ],
+      "support": 4,
+      "aid": 3,
+      "cutoff": "5:30 PM",
+      "lodging": "Brown County State Park, Nashville IN inns, limited rooms at Story Inn, optional primitive on-site camping",
+      "diff": 3,
+      "enriched": true,
+      "lastSeen": "2027-01-01"
     }
   ],
   "archive": [
